@@ -264,6 +264,34 @@ footer span {
         padding: 60px 0;
     }
 
+/* =========================
+   PERBAIKAN EDUCATION & CONTACT
+========================= */
+
+#education {
+    position: relative;
+    padding-top: 90px;
+    padding-bottom: 120px;
+}
+
+#education .card-custom {
+    height: auto;
+    margin-bottom: 25px;
+}
+
+#contact {
+    position: relative;
+    clear: both;
+    padding-top: 120px;
+    padding-bottom: 90px;
+}
+
+#contact .card-custom {
+    height: auto;
+}
+
+    
+
     #home h1 {
         font-size: 34px;
     }
